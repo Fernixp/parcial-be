@@ -10,6 +10,7 @@ class EmpleadoUpdateRequest extends BaseFormRequest
     }
     public function rules(): array
     {
+        $empleado_id = $this->route('empleado');
         return [
             'nombre' => [
                 'sometimes',
@@ -27,6 +28,7 @@ class EmpleadoUpdateRequest extends BaseFormRequest
                 'sometimes',
                 'email',
                 'max:100',
+                "unique:empleados,correo,$empleado_id",
             ],
             'salario' => [
                 'sometimes',

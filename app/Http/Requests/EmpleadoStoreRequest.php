@@ -16,7 +16,7 @@ class EmpleadoStoreRequest extends BaseFormRequest
         return [
             'nombre' => 'required|string|max:255',
             'apellido' => 'required|string|max:255',
-            'correo' => 'required|email|max:255',
+            'correo' => 'required|email|max:255|unique:empleados,correo',
             'salario' => 'required|numeric',
         ];
     }

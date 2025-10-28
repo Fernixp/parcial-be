@@ -11,7 +11,7 @@ class EmpleadoController extends Controller
 {
     public function index()
     {
-        $data = Empleado::all();
+        $data = Empleado::orderBy('id', 'desc')->get();
         return response()->json($data);
     }
 
