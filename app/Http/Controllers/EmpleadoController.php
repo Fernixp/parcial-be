@@ -73,7 +73,7 @@ class EmpleadoController extends Controller
         } else {
             return response()->json([
                 'data' => [],
-                'message' => 'no se encontró ningun registro',
+                'message' => 'No se encontró ningun registro',
             ]);
         }
     }
